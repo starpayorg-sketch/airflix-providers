@@ -1,0 +1,10 @@
+[
+  {
+    "display_name": "NetVlyx",
+    "value": "netvlyx",
+    "version": "1.0.0",
+    "icon": "https://netvlyx.pages.dev/icon-192x192.png",
+    "type": "global",
+    "disabled": false
+  }
+]
